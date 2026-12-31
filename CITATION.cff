@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper.
+title: Fuzzy-FMMA
+license: MIT
+authors:
+  - family-names: Shin
+    given-names: Kyung Jin
+preferred-citation:
+  type: article
+  title: Fuzzy Multiple Moderation and Moderated-Mediation Analysis Based on L1 and L2 Metrics with Evolutionary Algorithms and Neural-Networks
+  authors:
+    - family-names: Shin
+      given-names: Kyung Jin
+    - family-names: Kim
+      given-names: Beom Seok
+    - family-names: Geem
+      given-names: Zong Woo
+    - family-names: Lee
+      given-names: Geon Hee
+    - family-names: Baik
+      given-names: Sung Wook
+    - family-names: Yoon
+      given-names: Jin Hee
+  journal: International Journal of Fuzzy Systems
+  volume: 28
+  issue: 8
+  start: 3403
+  end: 3429
+  year: 2026
+  doi: 10.1007/s40815-025-02145-3

@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+
+# Data that may not be redistributed (see data/README.md)
+data/solar.csv
+data/glbwarm.csv
+data/PV_Elec_Gas2.csv
+data/weather_in_Antwerp.csv
